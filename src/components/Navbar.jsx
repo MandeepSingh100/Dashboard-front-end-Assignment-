@@ -21,7 +21,7 @@ const Navbar = () => {
                 </div>
                 <div className='flex gap-5 items-center'>
                     <div className='w-12 mx-[-23px] cursor-pointer'>
-                        <img src="./public/user.png" alt="user img" />
+                        <img src="/user.png" alt="user img" />
                     </div>
                     <p className='text-gray-500 font-bold text-[14px] text-center'>Client</p>
                     <button className='py-1 cursor-pointer hover:bg-green-700 bg-green-400 px-4 rounded-md text-white'>Logout</button>
