@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f3f6fb;
+}
+
+.widgets {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px
+}
+
+
+.modal {
+    background: rgba(0, 0, 0, 0.35);
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.modal .box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 420px
+}

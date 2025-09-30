@@ -1,0 +1,99 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "title": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "w1",
+          "name": "Cloud Accounts",
+          "text": "Random content for Cloud Accounts",
+           "data": {
+            "connected": 2,
+            "notConnected": 2
+          }
+        },
+        {
+          "id": "w2",
+          "name": "Cloud Account Risk Assessment",
+          "text": "Random content for risk",
+           "data": {
+            "low": 7000,
+            "medium": 1000,
+            "high": 1659
+          }
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "title": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "w3",
+          "name": "Top Namespace Alerts",
+          "text": "Random alerts text"
+        },
+        {
+          "id": "w4",
+          "name": "Workload Alerts",
+          "text": "Workload alerts sample"
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "title": "Registry Scan",
+      "widgets": [
+        {
+          "id": "w5",
+          "name": "Image Risk Assessment",
+          "text": "Image risk details"
+        },
+        {
+          "id": "w6",
+          "name": "Image Security Issues",
+          "text": "Security issues sample"
+        }
+      ]
+    }
+  ],
+  
+  "allWidgets": [
+    {
+      "id": "w1",
+      "name": "Cloud Accounts",
+      "text": "Random content for Cloud Accounts"
+    },
+    {
+      "id": "w2",
+      "name": "Cloud Account Risk Assessment",
+      "text": "Random content for risk"
+    },
+    {
+      "id": "w3",
+      "name": "Top Namespace Alerts",
+      "text": "Random alerts text"
+    },
+    {
+      "id": "w4",
+      "name": "Workload Alerts",
+      "text": "Workload alerts sample"
+    },
+    {
+      "id": "w5",
+      "name": "Image Risk Assessment",
+      "text": "Image risk details"
+    },
+    {
+      "id": "w6",
+      "name": "Image Security Issues",
+      "text": "Security issues sample"
+    },
+    {
+      "id": "w7",
+      "name": "Custom Widget Template",
+      "text": "Example custom widget available for adding"
+    }
+  ]
+}
